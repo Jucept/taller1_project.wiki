@@ -9,3 +9,7 @@
 
 ### Menú de navegación con un nuevo elemento
 ![image](https://github.com/Jucept/taller1_project/assets/82523496/812c1cc4-75d9-40da-86c3-c69a6ecfc19b)
+
+### Carrusel
+![image](https://github.com/Jucept/taller1_project/assets/82523496/8581403f-3b39-4f0b-9e40-2cec41da952a)
+
